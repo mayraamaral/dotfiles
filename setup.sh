@@ -70,6 +70,12 @@ sudo apt install -y \
   code spotify-client \
   docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 
+log "Installing Docker Desktop"
+sudo apt install -y gnome-terminal
+wget -qO /tmp/docker-desktop-amd64.deb "https://desktop.docker.com/linux/main/amd64/docker-desktop-amd64.deb?utm_source=docker&utm_medium=webreferral&utm_campaign=docs-driven-download-linux-amd64"
+sudo apt-get update
+sudo apt install -y /tmp/docker-desktop-amd64.deb
+
 log "Installing DBeaver CE and Postman"
 sudo snap install dbeaver-ce
 sudo snap install postman

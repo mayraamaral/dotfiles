@@ -1,0 +1,50 @@
+format = """
+ $username\
+$hostname\
+$localip\
+$shlvl\
+$singularity\
+$kubernetes\
+$directory\
+$git_branch\
+$git_commit\
+$git_state\
+$git_metrics\
+$git_status\
+$docker_context\
+$terraform\
+$memory_usage\
+$openstack\
+$sudo\
+$cmd_duration\
+$os\
+$container\
+$time\
+$java\
+$nodejs\
+$python\
+$line_break\
+[ ❯ ](bold green)\
+"""
+add_newline = false
+
+[username]
+show_always = true
+
+[cmd_duration]
+min_time = 1_000  # em milissegundos (2 segundos)
+format = "took [$duration]($style)"
+
+[time]
+format = " at [$time](bold blue)"
+time_format = "%H:%M"
+disabled = false
+
+[java]
+format = '  via [${symbol}(${version} )]($style)'
+
+[nodejs]
+format = ' [$symbol($version )]($style)'
+
+[python]
+format = ' [${symbol}${pyenv_prefix}(${version} )(\($virtualenv\) )]($style)'

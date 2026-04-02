@@ -1,0 +1,7 @@
+# ~/.gitconfig
+
+[include]
+    path = ~/.gitconfig-personal
+
+[includeIf "gitdir:~/Documents/professional/"]
+    path = ~/.gitconfig-professional
